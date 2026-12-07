@@ -1,7 +1,7 @@
 import{test, expect} from "@playwright/test";
 import { LoginPage } from "../pages/LoginPage";
 import { ProductPage } from "../pages/ProductPage";
-import { cartPage } from "../pages/cartPage";
+import { cartPage } from "../pages/CartPage";
 import { checkOutPage } from "../pages/checkOutPage";
 import { overViewPage } from "../pages/overViewPage";
 import { userData } from "../utils/TestData";
