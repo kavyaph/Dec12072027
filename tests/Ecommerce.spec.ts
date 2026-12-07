@@ -1,9 +1,9 @@
 import{test, expect} from "@playwright/test";
 import { LoginPage } from "../pages/LoginPage";
 import { ProductPage } from "../pages/ProductPage";
-import { cartPage } from "../pages/CartPage";
-import { checkOutPage } from "../pages/CheckoutPage";
-import { overViewPage } from "../pages/OverviewPage";
+import { cartPage } from "../pages/cartPage";
+import { checkOutPage } from "../pages/checkOutPage";
+import { overViewPage } from "../pages/overViewPage";
 import { userData } from "../utils/TestData";
 test('complete purchase flow', async({page}) => {
     const loginpage = new LoginPage(page);
